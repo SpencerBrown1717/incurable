@@ -1,5 +1,103 @@
 [
   {
+    "publishedAt": "2026-12-04",
+    "stories": [
+      {
+        "slug": "velexbru-fda-cns-lymphoma",
+        "kicker": "Innovative Medicine",
+        "date": "2026-12-03",
+        "title": "FDA clears the first U.S. treatment specifically for primary CNS lymphoma",
+        "dek": "Tirabrutinib earned accelerated approval for certain previously treated adults with this rare, aggressive cancer.",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The U.S. Food and Drug Administration granted accelerated approval to tirabrutinib, sold as Velexbru, for adults with primary central nervous system lymphoma who have already received at least one course of treatment that included high-dose methotrexate. The FDA based its decision on a Phase 2 study of 47 adults. The cancer shrank or became undetectable in 68% of participants. Among those who responded, the estimated median response lasted 9.3 months."
+          },
+          {
+            "type": "h2",
+            "text": "What the approval means for a rare cancer"
+          },
+          {
+            "type": "p",
+            "text": "This is the first FDA approval specifically for primary CNS lymphoma. The study had no comparison group, so it cannot show how the drug compares with other options or whether it helps people live longer. A confirmatory trial is underway to verify clinical benefit. The FDA also lists serious risks, including bleeding and liver injury."
+          }
+        ],
+        "sources": [
+          {
+            "name": "U.S. Food and Drug Administration",
+            "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
+          },
+          {
+            "name": "Deciphera Pharmaceuticals",
+            "url": "https://www.deciphera.com/news/us-fda-approves-deciphera-and-ono-pharmas-velexbrutm-tirabrutinib-treatment-primary-central"
+          }
+        ]
+      },
+      {
+        "slug": "charisma-sma-gene-therapy-first-cohort",
+        "kicker": "Gene Therapy",
+        "date": "2026-12-01",
+        "title": "Gene therapy trial for infants with spinal muscular atrophy advances",
+        "dek": "GEMMABio reported that the first three participants completed treatment in its Phase 1/2 study of GB221 in Brazil.",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "GEMMA Biotherapeutics said it completed treatment of the first three participants in CHARISMA, a Phase 1/2 study of an investigational gene therapy for infants with type 1 spinal muscular atrophy. According to the company, an independent monitoring committee recommended moving ahead, and regulators authorized the next groups. The study will include infants both with and without symptoms."
+          },
+          {
+            "type": "h2",
+            "text": "What the next groups can help establish"
+          },
+          {
+            "type": "p",
+            "text": "Type 1 spinal muscular atrophy can cause severe muscle weakness early in life. The next groups will give researchers more information about safety and early signs of benefit. This update marks progress in running the trial. It gives no evidence yet about how GB221 compares with existing treatments."
+          }
+        ],
+        "sources": [
+          {
+            "name": "GEMMA Biotherapeutics",
+            "url": "https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html"
+          },
+          {
+            "name": "ClinicalTrials.gov study record",
+            "url": "https://clinicaltrials.gov/study/NCT07070999"
+          }
+        ]
+      },
+      {
+        "slug": "pregnancy-mri-brain-fluid-changes",
+        "kicker": "Magnetic Resonance Imaging",
+        "date": "2026-11-30",
+        "title": "MRI tracks brain fluid system changes after pregnancy",
+        "dek": "A small imaging study found that some fluid-filled spaces in the brain remained enlarged up to two years after delivery.",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Researchers from the University of Illinois Chicago and Stanford University used MRI to follow 27 women before, during and after pregnancy. At the Radiological Society of North America’s annual meeting, they reported that the choroid plexus, which produces cerebrospinal fluid, returned to its earlier size after delivery. Small fluid-filled spaces around brain blood vessels showed a different pattern and remained larger than before pregnancy for up to two years."
+          },
+          {
+            "type": "h2",
+            "text": "Why the postpartum follow-up matters"
+          },
+          {
+            "type": "p",
+            "text": "Following participants after delivery helped the team see which changes persisted and which reversed. The results give researchers a starting point for studying whether these imaging changes are related to postpartum symptoms. This was a small conference study, and it did not establish that the changes cause symptoms."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Radiological Society of North America",
+            "url": "https://rsna.vporoom.com/2026-11-30-Pregnancy-Brain-Effects-May-Continue-Two-Years-After-Delivery"
+          },
+          {
+            "name": "AuntMinnie conference reporting",
+            "url": "https://cdn.auntminnie.com/resources/conference/rsna/2026/article/16542743/rsna-mri-shows-how-pregnancy-reroutes-brain-fluid-flow"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "publishedAt": "2026-11-27",
     "stories": [
       {
